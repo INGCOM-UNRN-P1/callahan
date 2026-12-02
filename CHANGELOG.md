@@ -4,6 +4,46 @@ Todos los cambios notables de este proyecto se documentan en este archivo.
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/);
 versiones según [SemVer](https://semver.org/lang/es/).
 
+## [2027-A.0] - 2026-12-02
+
+### Agregado
+
+- **verify**: desbordes, contratos validados antes de los provers y contraejemplos (Ola 23) (`f9eb682`)
+- **acsl**: verificar contratos exportados desde docblocks @pre/@post de corbel con Frama-C WP (`e0a0172`)
+- **contratos**: esqueletos ACSL desde los docblocks y metas de Frama-C explicadas (QoL #101) (`99bd102`)
+
+### Cambiado
+
+- **cli**: tomar el contrato de línea de comandos y los textos en español de yutani (N-ECO-14) (`68f0fac`)
+
+### Corregido
+
+- **verify**: descartar los provers que demuestran metas falsas (`be02dca`)
+- **mensajes**: marcar loop variant como palabra clave de ACSL (`e3f6016`)
+- **verify**: juzgar cada contrato por sus metas y no repetir explicaciones (`f8a89a5`)
+- **plugin**: informar a ripley la versión real de callahan (`2f1ada2`)
+
+### Documentación
+
+- **readme**: actualizar información de contacto (`1fd8c9d`)
+- **changelog**: una meta Failure salía sin explicación, no como demostrada (`04094be`)
+- **readme**: códigos de salida y salida JSON en la referencia generada (N-ECO-09) (`7f4fa59`)
+- **manual**: instalar desde git y no desde la ruta local del docente (N-ECO-21) (`3e973b2`)
+- **readme**: referencia generada de requisitos por sistema y comandos (N-ECO-09) (`38f1380`)
+
+### Mantenimiento
+
+- **workflows**: actualizar actions a versiones con Node.js 24 (`a92c538`)
+- **deps**: actualizar pin de yutani a 6e42d7ab (`a93bd69`)
+- **deps**: apuntar yutani a INGCOM-UNRN (`d973df7`)
+- **gitignore**: ignorar directorio de caché .frama-c y aislar cwd temporal (`2228ba2`)
+- **mypy**: tipos del paquete sin errores y exigidos en el CI (`2c00716`)
+- **ruff**: reglas B (bugbear, sin B008) corregidas y exigidas en el CI (`e6e8c99`)
+- **deps**: sube yutani a cf49348 (problemas de YAML en español) y alinea fijaciones (`8217f91`)
+- **deps**: subir yutani a 31f79c9 (taxonomía común de hallazgos) (`2852f0a`)
+- **deps**: subir yutani a 4b99a42 (N-ECO-14) (`7fc08c8`)
+- **cli**: probar doctor sin depender de que la máquina tenga Frama-C (`6df578c`)
+
 ## [Sin publicar]
 
 ### Agregado

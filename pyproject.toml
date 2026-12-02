@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "callahan"
-version = "0.2.0"
+version = "2027-A.0"
 description = "Verificador formal de contratos ACSL y especificaciones deductivas con Frama-C"
 readme = "README.md"
 license = {text = "GPL-3.0-or-later"}
